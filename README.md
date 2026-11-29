@@ -83,6 +83,8 @@ npm.cmd install
 npm.cmd run dev
 ```
 
+Run `npm.cmd run build` to generate the production files.
+
 ### 5. Open the Application
 
 Open the local address displayed in the terminal, typically:
