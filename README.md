@@ -150,3 +150,9 @@ Interested in software engineering, full-stack development, and cloud technologi
 The original `date-function.js` utility was provided by the CST 3519 course instructor.
 
 The React component implementation, calendar layout, and application integration were completed as part of the course project.
+
+## Portfolio navigation
+
+**Additional project · Project 16 of 27.** Earlier React calendar exercise; [advanced calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar).
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
